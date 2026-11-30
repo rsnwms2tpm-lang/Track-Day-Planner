@@ -1124,6 +1124,7 @@ $$("[data-tab]").forEach(b=>b.onclick=()=>setTab(b.dataset.tab));
 $("#prevYear").onclick=()=>{year=Math.max(2026,year-1);chosen=null;$("#monthPanel").hidden=true;$("#seasonView").hidden=false;renderMonths();fetchCrewSummary(year)};
 $("#nextYear").onclick=()=>{year=Math.min(2032,year+1);chosen=null;$("#monthPanel").hidden=true;$("#seasonView").hidden=false;renderMonths();fetchCrewSummary(year)};
 $("#closeMonth").onclick=()=>{chosen=null;$("#monthPanel").hidden=true;$("#seasonView").hidden=false;renderMonths();fetchCrewSummary(year);window.scrollTo({top:0,behavior:"smooth"})};
+$("#tdhHomeButton").onclick=()=>{setTab("planner");$("#closeMonth").click();};
 $("#previousMonth").onclick=()=>{if(!$("#previousMonth").disabled)openMonth(adjacentMonth(chosen,-1))};
 $("#followingMonth").onclick=()=>{if(!$("#followingMonth").disabled)openMonth(adjacentMonth(chosen,1))};
 $("#selectAllDates").onclick=()=>{
