@@ -543,3 +543,6 @@ footer{margin-top:33px;font-size:.67rem;color:#8997a3;text-align:center}
 @media (display-mode: standalone) and (max-width:390px) {
   .site-sticky .crew-menu { top:calc(76px + env(safe-area-inset-top, 0px)); }
 }
+
+/* Brand logo is the season overview shortcut, without changing its appearance. */
+button.brandmark{border:0;cursor:pointer;flex-shrink:0}
